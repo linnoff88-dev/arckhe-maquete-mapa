@@ -1,6 +1,6 @@
 # Model on the Map
 
-[![Model on the Map: your building rises floor by floor](guia/assets/banner-en.jpg)](https://inematds.github.io/maquete-mapa/guia/en/)
+[![Model on the Map: your building rises floor by floor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-maquete-mapa/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Model on the Map is a free kit that turns a building’s specs into a silent, fi
 
 ## 📖 User guide
 
-Full guide with all three versions at **https://inematds.github.io/maquete-mapa/guia/en/** · [Build from scratch](PLAYBOOK.en.md)
+Full guide with all three versions at **https://linnoff88-dev.github.io/arckhe-maquete-mapa/guia/en/** · [Build from scratch](PLAYBOOK.en.md)
 
 ## Getting started without coding
 
 Open Claude Code or Codex in a folder of your own and paste this:
 
 ```text
-Read the repository https://github.com/inematds/maquete-mapa (README.md and fichas/vinhedo-21.json). I want a 5-second video of my building rising from the map. Before you install or create anything, tell me in plain English what I still need on my computer and wait for me to say yes. Then ask me one question at a time about the building name, the city and street address of the lot, the building’s width and depth, how many floors are above the ground floor, how many windows are on each floor, whether it has a balcony, whether the roof is gabled or flat, the colors, and the two lines of text to show on screen. If I don’t know a measurement, label any estimate clearly and ask me to confirm it. Don’t make up measurements. Help me find the latitude and longitude of the lot. Download the map, create a file with my building details, and leave the examples as they are. Show me the building details in plain English before you generate anything. Once I say yes, generate images for me to review, then make all three versions of the video and tell me where to find the files. If the building is real, even if it hasn't been built yet, the on-screen notice should read "Illustrative model". I may answer in feet: convert to meters and show me both. All on-screen text should be in my language, including the map credit.
+Read the repository https://github.com/linnoff88-dev/arckhe-maquete-mapa (README.md and fichas/vinhedo-21.json). I want a 5-second video of my building rising from the map. Before you install or create anything, tell me in plain English what I still need on my computer and wait for me to say yes. Then ask me one question at a time about the building name, the city and street address of the lot, the building’s width and depth, how many floors are above the ground floor, how many windows are on each floor, whether it has a balcony, whether the roof is gabled or flat, the colors, and the two lines of text to show on screen. If I don’t know a measurement, label any estimate clearly and ask me to confirm it. Don’t make up measurements. Help me find the latitude and longitude of the lot. Download the map, create a file with my building details, and leave the examples as they are. Show me the building details in plain English before you generate anything. Once I say yes, generate images for me to review, then make all three versions of the video and tell me where to find the files. If the building is real, even if it hasn't been built yet, the on-screen notice should read "Illustrative model". I may answer in feet: convert to meters and show me both. All on-screen text should be in my language, including the map credit.
 ```
 
 ## What it doesn’t do
@@ -36,7 +36,7 @@ Read the repository https://github.com/inematds/maquete-mapa (README.md and fich
 - Tested on Linux ARM64 (Ubuntu) with Node 24, Python 3.12, and an NVIDIA GB10 GPU on December 13, 2026. Windows and macOS were not tested.
 
 ```bash
-git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
+git clone https://github.com/linnoff88-dev/arckhe-maquete-mapa && cd maquete-mapa
 npm install -g playwright && npx playwright install --with-deps chromium
 node ferramentas/maquete.mjs --versao todas      # ready-to-run example
 ```
@@ -90,4 +90,4 @@ After the test, the Opus version got a dark strip behind the map attribution. Ev
 
 The code is licensed under MIT. The maps are © OpenStreetMap contributors and licensed under the ODbL. Keep the attribution on screen. The buildings in the examples are fictional.
 
-INEMA.CLUB · https://inema.club
+ARCKHÉ AI · https://arckhe

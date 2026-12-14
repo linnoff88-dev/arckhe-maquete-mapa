@@ -10,7 +10,7 @@ const L = 1080, A = 1920, SS = 2, DUR = 5, FPS = 30, RAD = Math.PI / 180;
 // ?ficha=outro.json troca a ficha sem tocar em nada (para testar outro prédio)
 const [ficha, mapa] = await Promise.all([new URLSearchParams(location.search).get('ficha') || 'ficha.json', 'dados/mapa.json'].map(async u => (await fetch(u)).json()));
 const marca = ficha.marca || {}, TXT = ficha.texto || {}, FONTE = marca.fonte || 'Sora';
-const COR = { fundo: marca.fundo || '#10161d', destaque: marca.destaque || '#FACC15', texto: marca.texto || '#ffffff' };
+const COR = { fundo: marca.fundo || '#10161d', destaque: marca.destaque || '#6C67BD', texto: marca.texto || '#ffffff' };
 await Promise.all([400, 500, 600, 700].map(w => document.fonts.load(`${w} 64px "${FONTE}"`, 'Aç21·©')));
 
 // ───────── tempos (s) ─────────

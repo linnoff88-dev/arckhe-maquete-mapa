@@ -32,7 +32,7 @@ PEDIDO.md          la solicitud para crear la escena
 
 ### 1. Descargar la base · ⚙️
 ```bash
-git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
+git clone https://github.com/linnoff88-dev/arckhe-maquete-mapa && cd maquete-mapa
 npm install -g playwright && npx playwright install --with-deps chromium
 ```
 Comprobación: `bash testes/rodar.sh` → última línea `9/9`.

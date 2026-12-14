@@ -1,6 +1,6 @@
 # Maqueta en el mapa
 
-[![Maqueta en el mapa, tu edificio se construye piso por piso](guia/assets/banner-es.jpg)](https://inematds.github.io/maquete-mapa/guia/es/)
+[![Maqueta en el mapa, tu edificio se construye piso por piso](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-maquete-mapa/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Maqueta en el mapa es un kit gratuito que convierte la ficha de un edificio en u
 
 ## 📖 Guía de uso
 
-Guía completa con las tres versiones **https://inematds.github.io/maquete-mapa/guia/es/** · Construcción desde cero en [PLAYBOOK.es.md](PLAYBOOK.es.md)
+Guía completa con las tres versiones **https://linnoff88-dev.github.io/arckhe-maquete-mapa/guia/es/** · Construcción desde cero en [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
 ## Para empezar sin programar
 
 Abre Claude Code o Codex en una carpeta tuya y pega lo siguiente.
 
 ```text
-Lee el repositorio https://github.com/inematds/maquete-mapa (README.md y fichas/vinhedo-21.json). Quiero un video de 5 segundos en el que se vea cómo se levanta mi edificio en el mapa. Antes de instalar o crear algo, dime con palabras sencillas qué le falta a mi computadora y espera a que te diga que sí. Después, pregúntame una cosa a la vez: el nombre del edificio, la ciudad y la dirección del terreno, el ancho y el fondo, cuántos pisos hay por encima de la planta baja, cuántas ventanas hay por piso, si tiene balcón, si el techo es a dos aguas o plano, los colores y las dos frases que aparecen en pantalla. Si no sé alguna medida, aclara que es una estimación y pídeme que la confirme. No inventes datos. Busca conmigo la latitud y la longitud del terreno, descarga el mapa y crea mi ficha sin cambiar los ejemplos. Antes de generar nada, muéstrame la ficha con palabras sencillas. Cuando te diga que sí, genera fotos para revisar y luego el video en las tres versiones. Dime dónde están los archivos. Si es un edificio real, aunque todavía no esté construido, el aviso en pantalla debe decir "maqueta ilustrativa". Todo el texto en pantalla debe estar en español, incluido el crédito del mapa.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-maquete-mapa (README.md y fichas/vinhedo-21.json). Quiero un video de 5 segundos en el que se vea cómo se levanta mi edificio en el mapa. Antes de instalar o crear algo, dime con palabras sencillas qué le falta a mi computadora y espera a que te diga que sí. Después, pregúntame una cosa a la vez: el nombre del edificio, la ciudad y la dirección del terreno, el ancho y el fondo, cuántos pisos hay por encima de la planta baja, cuántas ventanas hay por piso, si tiene balcón, si el techo es a dos aguas o plano, los colores y las dos frases que aparecen en pantalla. Si no sé alguna medida, aclara que es una estimación y pídeme que la confirme. No inventes datos. Busca conmigo la latitud y la longitud del terreno, descarga el mapa y crea mi ficha sin cambiar los ejemplos. Antes de generar nada, muéstrame la ficha con palabras sencillas. Cuando te diga que sí, genera fotos para revisar y luego el video en las tres versiones. Dime dónde están los archivos. Si es un edificio real, aunque todavía no esté construido, el aviso en pantalla debe decir "maqueta ilustrativa". Todo el texto en pantalla debe estar en español, incluido el crédito del mapa.
 ```
 
 ## Qué no hace
@@ -36,7 +36,7 @@ Lee el repositorio https://github.com/inematds/maquete-mapa (README.md y fichas/
 - Probado en Linux ARM64 (Ubuntu) con Node 24, Python 3.12 y una tarjeta NVIDIA GB10 el 13/12/2026. No se ha probado en Windows ni en macOS.
 
 ```bash
-git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
+git clone https://github.com/linnoff88-dev/arckhe-maquete-mapa && cd maquete-mapa
 npm install -g playwright && npx playwright install --with-deps chromium
 node ferramentas/maquete.mjs --versao todas      # ejemplo listo para usar
 ```
@@ -90,4 +90,4 @@ Después de la prueba, se añadió una franja oscura detrás del crédito del ma
 
 El código tiene licencia MIT. Los mapas son © colaboradores de OpenStreetMap y tienen licencia ODbL. Mantén el crédito en pantalla. Los edificios de los ejemplos son ficticios.
 
-INEMA.CLUB · https://inema.club
+ARCKHÉ AI · https://arckhe

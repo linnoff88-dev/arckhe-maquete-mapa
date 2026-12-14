@@ -32,7 +32,7 @@ PEDIDO.md          the scene prompt
 
 ### 1. Download the starter project · ⚙️
 ```bash
-git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
+git clone https://github.com/linnoff88-dev/arckhe-maquete-mapa && cd maquete-mapa
 npm install -g playwright && npx playwright install --with-deps chromium
 ```
 Check that the last line of `bash testes/rodar.sh` reads `9/9`.

@@ -1,6 +1,6 @@
 # Maquete no Mapa
 
-[![Maquete no Mapa: o seu prédio sobe andar por andar](guia/assets/banner.jpg)](https://inematds.github.io/maquete-mapa/guia/)
+[![Maquete no Mapa: o seu prédio sobe andar por andar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-maquete-mapa/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ O Maquete no Mapa é um kit grátis que transforma a ficha de um prédio num ví
 
 ## 📖 Guia de uso
 
-Guia completo, com as três versões: **https://inematds.github.io/maquete-mapa/guia/** · Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
+Guia completo, com as três versões: **https://linnoff88-dev.github.io/arckhe-maquete-mapa/guia/** · Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## Para começar sem programar
 
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/maquete-mapa (README.md e fichas/vinhedo-21.json). Quero o vídeo de 5 segundos do meu prédio subindo no mapa. Antes de instalar ou criar qualquer coisa, me diga em linguagem simples o que falta no meu computador e espere o meu sim. Depois me pergunte, uma coisa de cada vez: nome do prédio, cidade e endereço do terreno, largura e fundo, quantos andares acima do térreo, quantas janelas por andar, se tem sacada, se o telhado é de duas águas ou plano, as cores, e as duas frases que aparecem na tela. Se eu não souber uma medida, diga que é estimativa e peça a minha confirmação; não invente. Ache a latitude e a longitude do terreno comigo, baixe o mapa, crie a minha ficha sem mudar os exemplos e me mostre a ficha em linguagem simples antes de gerar. Com o meu sim, gere fotos de conferência e depois o vídeo nas três versões, e me diga onde estão os arquivos. Se for um prédio de verdade, mesmo que ainda não construído, o aviso na tela deve ser "maquete ilustrativa".
+Leia o repositório https://github.com/linnoff88-dev/arckhe-maquete-mapa (README.md e fichas/vinhedo-21.json). Quero o vídeo de 5 segundos do meu prédio subindo no mapa. Antes de instalar ou criar qualquer coisa, me diga em linguagem simples o que falta no meu computador e espere o meu sim. Depois me pergunte, uma coisa de cada vez: nome do prédio, cidade e endereço do terreno, largura e fundo, quantos andares acima do térreo, quantas janelas por andar, se tem sacada, se o telhado é de duas águas ou plano, as cores, e as duas frases que aparecem na tela. Se eu não souber uma medida, diga que é estimativa e peça a minha confirmação; não invente. Ache a latitude e a longitude do terreno comigo, baixe o mapa, crie a minha ficha sem mudar os exemplos e me mostre a ficha em linguagem simples antes de gerar. Com o meu sim, gere fotos de conferência e depois o vídeo nas três versões, e me diga onde estão os arquivos. Se for um prédio de verdade, mesmo que ainda não construído, o aviso na tela deve ser "maquete ilustrativa".
 ```
 
 ## O que ele não faz
@@ -36,7 +36,7 @@ Leia o repositório https://github.com/inematds/maquete-mapa (README.md e fichas
 - Testado em Linux ARM64 (Ubuntu) com Node 24, Python 3.12 e placa NVIDIA GB10, em 13/12/2026. Windows e macOS não foram testados.
 
 ```bash
-git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
+git clone https://github.com/linnoff88-dev/arckhe-maquete-mapa && cd maquete-mapa
 npm install -g playwright && npx playwright install --with-deps chromium
 node ferramentas/maquete.mjs --versao todas      # exemplo pronto
 ```
@@ -90,4 +90,4 @@ Depois do teste, a versão Opus ganhou uma faixa escura atrás do crédito do ma
 
 Código: MIT. Mapas: © colaboradores do OpenStreetMap, licença ODbL; mantenha o crédito na tela. Prédios dos exemplos são fictícios.
 
-INEMA.CLUB · https://inema.club
+ARCKHÉ AI · https://arckhe

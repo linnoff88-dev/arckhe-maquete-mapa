@@ -32,7 +32,7 @@ PEDIDO.md          o pedido da cena
 
 ### 1. Baixar a base · ⚙️
 ```bash
-git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
+git clone https://github.com/linnoff88-dev/arckhe-maquete-mapa && cd maquete-mapa
 npm install -g playwright && npx playwright install --with-deps chromium
 ```
 Conferência: `bash testes/rodar.sh` → última linha `9/9`.
